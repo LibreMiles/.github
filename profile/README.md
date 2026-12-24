@@ -11,10 +11,12 @@ LibreMiles is a free, open-source, privacy-first rewards wallet for India — tr
 ## Screenshots (demo data)
 
 <p>
-  <img src="https://raw.githubusercontent.com/LibreMiles/libremiles/main/design/screenshots/light-mobile-portfolio.png" width="220" alt="Wallet portfolio, light theme (demo data)" />
-  <img src="https://raw.githubusercontent.com/LibreMiles/libremiles/main/design/screenshots/dark-mobile-portfolio.png" width="220" alt="Wallet portfolio, dark theme (demo data)" />
-  <img src="https://raw.githubusercontent.com/LibreMiles/libremiles/main/design/screenshots/light-mobile-expiries.png" width="220" alt="Expiries timeline (demo data)" />
-  <img src="https://raw.githubusercontent.com/LibreMiles/libremiles/main/design/screenshots/dark-mobile-feed-latest.png" width="220" alt="Miles news feed (demo data)" />
+
+<img width="220"  alt="Screenshot iPhone 17 20-12-2026 at 5 26 18 PM" src="https://github.com/user-attachments/assets/70f5e453-6bdd-44eb-ade1-95260a8b9d9a" />
+<img width="220"  alt="Screenshot iPhone 17 20-12-2026 at 5 26 22 PM" src="https://github.com/user-attachments/assets/1527d6e2-8071-4169-9295-d88749731205" />
+<img width="220" alt="Screenshot iPhone 17 20-12-2026 at 5 24 18 PM" src="https://github.com/user-attachments/assets/236b5ff3-563d-4e0a-b486-7a3e761c7be3" />
+
+  <img width="220"  alt="Screenshot iPhone 17 20-12-2026 at 5 24 26 PM" src="https://github.com/user-attachments/assets/63c335ce-6fb5-4909-b7ab-b259d765324e" />
 </p>
 
 ## What it does
