@@ -35,7 +35,7 @@ Sync today: Air India Maharaja Club, IndiGo BluChip, Accor ALL, Marriott Bonvoy,
 |---|---|
 | 🌐 [libremiles.com](https://libremiles.com) | Website |
 | 📊 [status.libremiles.com](https://status.libremiles.com) | Service status |
-| 💬 [Slack](https://app.slack.com/t/libremiles/join/cFGQcsDxMSn) | Community chat — start in #welcome |
+| 💬 [Discord](https://discord.gg/juvyAdwPMd) | Community chat — start in #welcome |
 | 🗣️ [GitHub Discussions](https://github.com/LibreMiles/libremiles/discussions) | Ideas, questions, roadmap votes |
 | 🐛 [Issues](https://github.com/LibreMiles/libremiles/issues) | Bugs and feature requests |
 | 📖 [Wiki](https://github.com/LibreMiles/libremiles/wiki) | Design docs: feed, funding, testing, observability |
@@ -44,7 +44,7 @@ Sync today: Air India Maharaja Club, IndiGo BluChip, Accor ALL, Marriott Bonvoy,
 
 ## Contributing
 
-New contributors welcome — pick a [good first issue](https://github.com/LibreMiles/libremiles/issues), say hi in [Slack #developers](https://app.slack.com/t/libremiles/join/cFGQcsDxMSn), or open a [Discussion](https://github.com/LibreMiles/libremiles/discussions). Main repo: [LibreMiles/libremiles](https://github.com/LibreMiles/libremiles). Please use synthetic/demo data only — never real membership IDs.
+New contributors welcome — pick a [good first issue](https://github.com/LibreMiles/libremiles/issues), say hi in [Discord #developers](https://discord.gg/juvyAdwPMd), or open a [Discussion](https://github.com/LibreMiles/libremiles/discussions). Main repo: [LibreMiles/libremiles](https://github.com/LibreMiles/libremiles). Please use synthetic/demo data only — never real membership IDs.
 
 ## Support
 
